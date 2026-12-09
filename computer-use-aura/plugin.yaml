@@ -1,0 +1,13 @@
+name: computer-use-aura
+label: Computer Use Aura
+version: 1.0.0
+author: shengqiqwq-spec
+homepage: https://github.com/shengqiqwq-spec/hermes-aura-plugins/tree/main/computer-use-aura
+description: >
+  Cyberpunk light border on the Hermes window while the computer_use tool runs.
+  A 3px cyan / purple / blue / magenta gradient slides along all four window
+  edges with a soft outer bloom, and a halo ring follows the pointer. The frame
+  is window-scoped, never screen-scoped, and yields to Hermes Busy Aura so only
+  one border is ever visible.
+  Desktop-only (desktop/plugin.js); no agent tools, hooks or env vars.
+tags: [desktop, appearance, effect, computer-use]
