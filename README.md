@@ -16,8 +16,24 @@ applications), vendor-free plain ESM, and make no network calls or telemetry.
 
 ## Install
 
-Install each from the Hermes plugin catalog, then enable it in
-**Settings ▸ Capabilities ▸ Plugins**.
+**From the plugin catalog** (after the catalog entry merges):
+
+```bash
+hermes plugins install computer-use-aura
+hermes plugins install hermes-busy-aura
+```
+
+**From a release archive** (works today): download the zip for the plugin you
+want from [Releases](https://github.com/shengqiqwq-spec/hermes-aura-plugins/releases),
+unzip it so you have a folder named after the plugin, and drop that folder into
+`$HERMES_HOME/plugins/` — then enable it.
+
+> This repo holds **two** plugins side by side, so it has no root `plugin.yaml`.
+> `hermes plugins install <this-repo-url>` clones the whole repo as one package
+> and will not find a plugin; use a catalog entry or a release archive instead.
+
+Either way, the desktop half ships **opt-in**: flip it on in
+**Settings ▸ Capabilities ▸ Plugins** after installing.
 
 ## License
 

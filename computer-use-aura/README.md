@@ -19,8 +19,17 @@ driving your screen.
 
 ## Install
 
-Install from the plugin catalog, then flip it on in **Settings ▸ Capabilities ▸
-Plugins** — the desktop half ships opt-in.
+```bash
+hermes plugins install computer-use-aura                 # once the catalog entry merges
+```
+
+Or download `computer-use-aura-1.0.0.zip` from
+[Releases](https://github.com/shengqiqwq-spec/hermes-aura-plugins/releases) and
+unzip it into `$HERMES_HOME/plugins/` (the folder inside the zip is already
+named `computer-use-aura`).
+
+Either way the desktop half ships **opt-in**: flip it on in
+**Settings ▸ Capabilities ▸ Plugins**.
 
 ## Notes
 

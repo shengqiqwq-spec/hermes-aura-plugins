@@ -18,8 +18,17 @@ the room.
 
 ## Install
 
-Install from the plugin catalog, then flip it on in **Settings ▸ Capabilities ▸
-Plugins** — the desktop half ships opt-in.
+```bash
+hermes plugins install hermes-busy-aura                 # once the catalog entry merges
+```
+
+Or download `hermes-busy-aura-1.0.0.zip` from
+[Releases](https://github.com/shengqiqwq-spec/hermes-aura-plugins/releases) and
+unzip it into `$HERMES_HOME/plugins/` (the folder inside the zip is already
+named `hermes-busy-aura`).
+
+Either way the desktop half ships **opt-in**: flip it on in
+**Settings ▸ Capabilities ▸ Plugins**.
 
 ## Notes
 
