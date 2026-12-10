@@ -6,7 +6,7 @@ window to show what the agent is doing.
 | Plugin | Shows when | Colour |
 |---|---|---|
 | [computer-use-aura](computer-use-aura) | the `computer_use` tool runs | cyan / electric purple / cobalt / magenta |
-| [hermes-busy-aura](hermes-busy-aura) | any conversation is running a turn | emerald / teal / lime |
+| [hermes-busy-aura](hermes-busy-aura) | any conversation is running a turn | blue → purple → red → orange → yellow round trip |
 
 They are **mutually exclusive**: when `computer_use` is on screen, the busy border
 hides completely, so exactly one border is visible at a time.

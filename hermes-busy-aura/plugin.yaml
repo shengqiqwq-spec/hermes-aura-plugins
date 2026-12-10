@@ -1,12 +1,14 @@
 name: hermes-busy-aura
 label: Hermes Busy Aura
-version: 1.0.0
+version: 1.1.0
 author: shengqiqwq-spec
 homepage: https://github.com/shengqiqwq-spec/hermes-aura-plugins/tree/main/hermes-busy-aura
 description: >
-  Green light border on the Hermes window while any conversation is running a
-  turn. Two short emerald / teal / lime trails chase the frame and alternate
-  between opposite diagonals, so "working" is visible from across the room.
-  Yields to Computer Use Aura while computer_use is on screen.
-  Desktop-only (desktop/plugin.js); no agent tools, hooks or env vars.
+  Light border on the Hermes window while any conversation is running a turn.
+  Four fish-shaped rails, each half the length of its edge, circle the frame
+  clockwise with the whitish head leading. Body colour cycles deep blue ->
+  purple -> red -> orange-yellow -> bright yellow and retraces the same ramp
+  backwards, so the loop never jumps. Yields to Computer Use Aura while
+  computer_use is on screen. Desktop-only (desktop/plugin.js); no agent tools,
+  hooks or env vars.
 tags: [desktop, appearance, effect, status]
