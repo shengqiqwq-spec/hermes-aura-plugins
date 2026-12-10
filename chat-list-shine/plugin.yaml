@@ -1,0 +1,14 @@
+name: chat-list-shine
+label: Chat List Shine
+version: 1.0.0
+author: shengqiqwq-spec
+homepage: https://github.com/shengqiqwq-spec/hermes-aura-plugins/tree/main/chat-list-shine
+description: >
+  Soft metallic reflection sweeping across the conversation-list column while
+  any conversation is running a turn. Strictly gated: it only paints when a
+  real session row exists, the sidebar is expanded and on screen, and the pane
+  is not covered - anything the app raises (dialogs z-50, the floating pet
+  z-60) sits above it, so it never shines over a surface that is not the list.
+  Direction (4), sweep speed and intensity are adjustable in Settings > Plugins.
+  Desktop-only (desktop/plugin.js); no agent tools, hooks or env vars.
+tags: [desktop, appearance, effect, status]
